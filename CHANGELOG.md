@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to CAE are listed here. Versions follow [Semantic Versioning](https://semver.org).
+All notable changes to Caemory are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
 ## Unreleased
 

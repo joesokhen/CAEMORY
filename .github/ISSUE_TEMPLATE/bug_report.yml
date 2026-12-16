@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in CAE doesn't work as described.
+description: Something in Caemory doesn't work as described.
 labels: ["bug"]
 body:
   - type: markdown
@@ -19,14 +19,14 @@ body:
     attributes:
       label: Steps to reproduce
       placeholder: |
-        1. Open CAE
+        1. Open Caemory
         2. ...
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: CAE version
+      label: Caemory version
       placeholder: "0.2.0"
     validations:
       required: true

@@ -1,16 +1,16 @@
 # FAQ
 
-**Which apps does CAE work with?**
+**Which apps does Caemory work with?**
 Claude Code (terminal, desktop app and IDE extensions) and Codex (CLI, app and IDE extension), on macOS.
 
-**Does CAE send my data anywhere?**
-No. Notes stay on your Mac, and CAE doesn't connect to the internet. See [Privacy](privacy.md).
+**Does Caemory send my data anywhere?**
+No. Notes stay on your Mac, and Caemory doesn't connect to the internet. See [Privacy](privacy.md).
 
-**Does CAE run its own AI model?**
-No. Your assistant reads and writes the notes. CAE stores them, keeps their revisions, and finds the ones that match.
+**Does Caemory run its own AI model?**
+No. Your assistant reads and writes the notes. Caemory stores them, keeps their revisions, and finds the ones that match.
 
 **Will it slow my assistant down?**
-CAE's own lookups take well under a tenth of a second in my tests. With a good card, the assistant often answers faster, because it doesn't have to search for what it already knows.
+Caemory's own lookups take well under a tenth of a second in my tests. With a good card, the assistant often answers faster, because it doesn't have to search for what it already knows.
 
 **What gets saved?**
 What the assistant judges worth reusing: preferences, decisions, corrected facts, project knowledge. Not secrets, transcripts or activity logs. You can turn saving off.

@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea for CAE.
+description: Suggest an idea for Caemory.
 labels: ["enhancement"]
 body:
   - type: textarea
