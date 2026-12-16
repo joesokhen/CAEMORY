@@ -1,0 +1,31 @@
+# FAQ
+
+**Which apps does CAE work with?**
+Claude Code (terminal, desktop app and IDE extensions) and Codex (CLI, app and IDE extension), on macOS.
+
+**Does CAE send my data anywhere?**
+No. Notes stay on your Mac, and CAE doesn't connect to the internet. See [Privacy](privacy.md).
+
+**Does CAE run its own AI model?**
+No. Your assistant reads and writes the notes. CAE stores them, keeps their revisions, and finds the ones that match.
+
+**Will it slow my assistant down?**
+CAE's own lookups take well under a tenth of a second in my tests. With a good card, the assistant often answers faster, because it doesn't have to search for what it already knows.
+
+**What gets saved?**
+What the assistant judges worth reusing: preferences, decisions, corrected facts, project knowledge. Not secrets, transcripts or activity logs. You can turn saving off.
+
+**Can I see and delete what's saved?**
+Yes, on the **Memory** tab.
+
+**What happens when a fact changes?**
+The note gets a new revision. Assistants see the newest one, and the earlier ones stay readable as history until you delete the note.
+
+**Can I keep projects apart?**
+Yes. Choose **A separate memory per folder**.
+
+**Windows or Linux?**
+Not yet.
+
+**Is the source code available?**
+Not in this repository. I publish signed builds here.
