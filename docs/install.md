@@ -9,11 +9,10 @@
 
 1. Download Caemory from the [Releases](https://github.com/joesokhen/CAEMORY/releases) page of this repository. Download it only from there.
 2. Open the download and move Caemory to your Applications folder.
-3. Open Caemory. The app opens a page in your browser.
+3. Open Caemory. Its window opens, and Caemory stays in the menu bar after you close it.
 4. On the **Connect** tab, tick each app you want to connect: **Claude Code**, **Codex**, or both.
 5. Click **Review changes** to see exactly what will change, then click **Apply**.
-6. If you use Codex, trust Caemory's hooks. Codex runs a new hook only after you approve it. Either tick **Trust Caemory's hooks in Codex** and click **Apply**, or approve the hooks yourself in Codex's settings, under Hooks.
-7. Start a new session in Claude Code or Codex.
+6. Start a new session in Claude Code or Codex.
 
 The Connect tab then shows each app as **Connected**, and when it last reached Caemory.
 
@@ -28,7 +27,7 @@ For each app you tick, Caemory:
   - Codex: a marked block in `~/.codex/AGENTS.md`, because that file cannot import another one;
 - adds two hooks to the app's settings (`~/.claude/settings.json` or `~/.codex/hooks.json`): one when a session starts, one when you send a prompt.
 
-If you tick **Trust Caemory's hooks in Codex**, Caemory also writes the trust entries for its own two hooks to `~/.codex/config.toml`, the same entries Codex writes when you approve them yourself.
+Codex runs a hook only after you approve it, so connecting Codex also approves Caemory's own two hooks: Caemory writes their entries to `~/.codex/config.toml`, the same entries Codex writes when you approve hooks in its settings. Without them Codex would skip both hooks.
 
 Before Caemory changes a file for the first time, it saves a copy next to it, named after the file with `.cae-backup` added. Unticking an app removes only what Caemory added.
 

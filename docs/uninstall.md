@@ -7,7 +7,7 @@
 3. Untick **Warn me if Caemory stops working**.
 4. Click **Apply**.
 
-This removes everything Caemory added to the apps: the tool registration, the instructions, the hooks, and the Codex trust entries Caemory wrote. Trust you gave Codex yourself is left alone. Unticking the warning removes the background check.
+This removes everything Caemory added to the apps: the tool registration, the instructions, the hooks, and the approvals for Caemory's two hooks in Codex. Approvals for other hooks are left alone. Unticking the warning removes the background check.
 
 ## Delete your notes and Caemory's files
 

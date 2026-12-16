@@ -44,7 +44,6 @@ To hear when it's out, click **Watch** at the top of this page, then **Custom**,
 1. Download Caemory from [Releases](https://github.com/joesokhen/CAEMORY/releases). Download it only from this page.
 2. Open the download and move Caemory to Applications.
 3. Open Caemory. Tick the apps you use, then click **Apply**.
-4. If you use Codex, trust Caemory's hooks: tick **Trust Caemory's hooks in Codex**, or approve them yourself in Codex's settings.
 
 Then start a new session in either app and tell it something worth remembering.
 

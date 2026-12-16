@@ -6,9 +6,7 @@ Open Caemory, make sure the app is ticked, and click **Apply** again. Then start
 
 ## Codex ignores Caemory's hooks
 
-Codex runs a hook only after you trust it, and it asks again whenever a hook changes. Tick **Trust Caemory's hooks in Codex** and click **Apply**, or approve the hooks in Codex's settings, under Hooks.
-
-If Caemory's page says the hooks are untrusted after a Codex update, trust them again the same way.
+Codex runs a hook only after you approve it, and it asks again whenever a hook changes. Connecting Codex in Caemory approves Caemory's hooks for you. If Caemory says Codex no longer approves them, open Caemory and click **Apply**.
 
 ## No card appears with my prompt
 
@@ -20,7 +18,7 @@ Tell the assistant the correct fact. It will save a new revision of the same not
 
 ## I got a "Caemory stopped working" notification
 
-The check sends one when Caemory's program is missing or can't start, an app no longer lists Caemory or its hooks, Codex's hooks are untrusted, or an app was used for two hours without its hooks reaching Caemory. Open Caemory: the **Connect** tab shows which app needs attention. Clicking **Apply** usually fixes it.
+The check sends one when Caemory's program is missing or can't start, an app no longer lists Caemory or its hooks, Codex no longer approves Caemory's hooks, or an app was used for two hours without its hooks reaching Caemory. Open Caemory: the **Connect** tab shows which app needs attention. Clicking **Apply** usually fixes it.
 
 ## Two sessions in the same folder
 
