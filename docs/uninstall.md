@@ -4,7 +4,7 @@
 
 1. Open Caemory.
 2. On the **Connect** tab, untick **Claude Code** and **Codex**.
-3. Untick **Warn me if Caemory stops working**.
+3. Untick **Tell me if an app stops reaching Caemory**.
 4. Click **Apply**.
 
 This removes everything Caemory added to the apps: the tool registration, the instructions, the hooks, and the approvals for Caemory's two hooks in Codex. Approvals for other hooks are left alone. Unticking the warning removes the background check.

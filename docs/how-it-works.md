@@ -24,7 +24,7 @@ Deleting a note removes it. Deletion takes priority over history.
 
 Caemory connects to Claude Code and Codex through MCP, the standard way these apps add tools. It also adds two small hooks to each app, which tell Caemory which session is talking to it and attach the card to your prompt.
 
-By default, every folder shares one memory. If you'd rather keep projects apart, choose **A separate memory per folder** in the app.
+By default, every folder shares one memory. If you'd rather keep projects apart, choose **A separate memory for each folder** in the app.
 
 ## Reported, not verified
 

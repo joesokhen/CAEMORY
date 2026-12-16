@@ -10,7 +10,7 @@ Codex runs a hook only after you approve it, and it asks again whenever a hook c
 
 ## No card appears with my prompt
 
-Caemory shows a card only when a note matches your prompt. If you know a note exists, ask the assistant to check its memory. You can also search for the note on the **Memory** tab.
+Caemory shows a card only when a note matches your prompt. If you know a note exists, ask the assistant to check its memory. You can also search for the note on the **Notes** tab.
 
 ## The assistant used an old fact
 
