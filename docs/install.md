@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- A Mac with Apple silicon.
+- A Mac with Apple silicon, running macOS 13 Ventura or later.
 - Claude Code, Codex, or both, installed and signed in on this Mac.
 
 ## Steps

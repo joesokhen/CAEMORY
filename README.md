@@ -30,13 +30,13 @@ Caemory began as CAE, a Continual Agent Intelligence Engine: an engine that lets
 
 ## Status
 
-Caemory is in active development. I'm preparing the first signed and notarized release for macOS, and it will appear under [Releases](https://github.com/joesokhen/CAEMORY/releases).
+Caemory 0.1.0, the first signed and notarized release for macOS, is out. Download it from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
 
-To hear when it's out, click **Watch** at the top of this page, then **Custom**, then **Releases**.
+To hear about new releases, click **Watch** at the top of this page, then **Custom**, then **Releases**.
 
 ## Requirements
 
-- A Mac with Apple silicon.
+- A Mac with Apple silicon, running macOS 13 Ventura or later.
 - Claude Code, Codex, or both, installed and signed in.
 
 ## Install
