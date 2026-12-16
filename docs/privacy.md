@@ -20,7 +20,7 @@ The assistants decide what to save, following Caemory's instructions: knowledge 
 You stay in control:
 
 - Turn off **Agents can save new notes**, and assistants can only search existing notes.
-- Browse and delete notes on the **Notes** tab.
+- Browse and delete notes in the **Notes** section, or erase them all with **Delete All Notes...** in the **General** section.
 - Delete `~/.cae` to remove everything. See [Uninstall](uninstall.md).
 
 Deleting a note removes it from Caemory. Copies that already exist elsewhere, such as an app's conversation history or your Mac's backups, are outside Caemory's reach.

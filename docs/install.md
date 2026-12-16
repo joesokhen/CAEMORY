@@ -10,11 +10,11 @@
 1. Download Caemory from the [Releases](https://github.com/joesokhen/CAEMORY/releases) page of this repository. Download it only from there.
 2. Open the download and move Caemory to your Applications folder.
 3. Open Caemory. Its window opens, and Caemory stays in the menu bar after you close it.
-4. On the **Connect** tab, tick each app you want to connect: **Claude Code**, **Codex**, or both.
-5. Click **Review changes** to see exactly what will change, then click **Apply**.
+4. In the **Apps** section, tick each app you want to connect: **Claude Code**, **Codex**, or both.
+5. A bar appears at the bottom of the window. Click **Review changes** to see exactly what will change, then click **Apply**.
 6. Start a new session in Claude Code or Codex.
 
-The Connect tab then shows each app as **Connected**, and when it last reached Caemory.
+The Apps section then shows each app as **Connected**, and when it last reached Caemory.
 
 ## What Apply changes
 
@@ -33,12 +33,17 @@ Before Caemory changes a file for the first time, it saves a copy next to it, na
 
 Both apps still ask before they run a Caemory tool, unless you allow it in the app.
 
-## Options
+## Settings
 
-| Option | What it does |
-|---|---|
-| One memory for all my folders | What an assistant learns in one folder can come back in another. This is the default. |
-| A separate memory per folder | Nothing crosses between folders. |
-| Let agents save notes | Off means assistants can only search notes that already exist. |
-| Show what a matching note says | The card shows the note's statement, not only its title. |
-| Warn me if Caemory stops working | Checks every 15 minutes and sends a macOS notification when an app stops reaching Caemory. |
+The window has four sections in its sidebar: **Apps**, **Memory**, **Notes** and **General**.
+
+| Section | Setting | What it does |
+|---|---|---|
+| Memory | One memory for all my folders | What an assistant learns in one folder can come back in another. This is the default. |
+| Memory | A separate memory for each folder | Nothing crosses between folders. |
+| Memory | Agents can save new notes | Off means assistants can only search notes that already exist. |
+| Notes | Search and refresh | Browse, search and delete the notes assistants have saved. |
+| General | Tell me if an app stops reaching Caemory | Checks every 15 minutes and sends a macOS notification when an app stops reaching Caemory. |
+| General | Appearance | System, Light or Dark. Changes right away. |
+| General | Reset settings | Puts the settings above back as they came, after you confirm. Only settings change: your notes stay, and apps stay connected. |
+| General | Delete all notes | Erases every note in every folder from this Mac, after a red warning that you must tick to confirm. This cannot be undone. |

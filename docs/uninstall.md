@@ -3,15 +3,17 @@
 ## Disconnect the apps
 
 1. Open Caemory.
-2. On the **Connect** tab, untick **Claude Code** and **Codex**.
-3. Untick **Tell me if an app stops reaching Caemory**.
+2. In the **Apps** section, untick **Claude Code** and **Codex**.
+3. In the **General** section, untick **Tell me if an app stops reaching Caemory**.
 4. Click **Apply**.
 
 This removes everything Caemory added to the apps: the tool registration, the instructions, the hooks, and the approvals for Caemory's two hooks in Codex. Approvals for other hooks are left alone. Unticking the warning removes the background check.
 
 ## Delete your notes and Caemory's files
 
-Your notes and Caemory's program live in `~/.cae`. To remove them, move that folder to the Trash:
+To delete only your notes, open Caemory and, in the **General** section, click **Delete All Notes...** and confirm. This cannot be undone.
+
+Your notes and Caemory's program live in `~/.cae`. To remove everything, move that folder to the Trash:
 
 1. In Finder, choose **Go > Go to Folder**, type `~/.cae`, and press Return.
 2. Go up one level, and move the `.cae` folder to the Trash.

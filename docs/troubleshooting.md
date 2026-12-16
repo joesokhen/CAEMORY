@@ -10,7 +10,7 @@ Codex runs a hook only after you approve it, and it asks again whenever a hook c
 
 ## No card appears with my prompt
 
-Caemory shows a card only when a note matches your prompt. If you know a note exists, ask the assistant to check its memory. You can also search for the note on the **Notes** tab.
+Caemory shows a card only when a note matches your prompt. If you know a note exists, ask the assistant to check its memory. You can also search for the note in the **Notes** section.
 
 ## The assistant used an old fact
 
@@ -18,7 +18,7 @@ Tell the assistant the correct fact. It will save a new revision of the same not
 
 ## I got a "Caemory stopped working" notification
 
-The check sends one when Caemory's program is missing or can't start, an app no longer lists Caemory or its hooks, Codex no longer approves Caemory's hooks, or an app was used for two hours without its hooks reaching Caemory. Open Caemory: the **Connect** tab shows which app needs attention. Clicking **Apply** usually fixes it.
+The check sends one when Caemory's program is missing or can't start, an app no longer lists Caemory or its hooks, Codex no longer approves Caemory's hooks, or an app was used for two hours without its hooks reaching Caemory. Open Caemory: the **Apps** section shows which app needs attention. Clicking **Apply** usually fixes it.
 
 ## Two sessions in the same folder
 

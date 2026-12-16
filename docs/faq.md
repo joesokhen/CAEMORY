@@ -16,7 +16,7 @@ Caemory's own lookups take well under a tenth of a second in my tests. With a go
 What the assistant judges worth reusing: preferences, decisions, corrected facts, project knowledge. Not secrets, transcripts or activity logs. You can turn saving off.
 
 **Can I see and delete what's saved?**
-Yes, on the **Notes** tab.
+Yes, in the **Notes** section. To erase every note at once, use **Delete All Notes...** in the **General** section; it cannot be undone.
 
 **What happens when a fact changes?**
 The note gets a new revision. Assistants see the newest one, and the earlier ones stay readable as history until you delete the note.
