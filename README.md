@@ -30,7 +30,7 @@ Caemory began as CAE, a Continual Agent Intelligence Engine: an engine that lets
 
 ## Status
 
-Caemory 0.1.0, the first signed and notarized release for macOS, is out. Download it from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
+Caemory 0.2.0, the first signed and notarized release for macOS, is out. Download it from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
 
 To hear about new releases, click **Watch** at the top of this page, then **Custom**, then **Releases**.
 

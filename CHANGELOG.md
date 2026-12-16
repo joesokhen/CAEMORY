@@ -2,7 +2,7 @@
 
 All notable changes to Caemory are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
-## 0.1.0 (2026-12-16)
+## 0.2.0 (2026-12-16)
 
 The first public release, for Macs with Apple silicon running macOS 13 or later. Signed with a Developer ID and notarized by Apple.
 
