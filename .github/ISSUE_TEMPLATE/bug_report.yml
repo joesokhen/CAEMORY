@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in CAE doesn't work as described.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please don't paste your notes, tokens or private file contents here.
+        Security problems go to the private form instead: see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open CAE
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CAE version
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 26.1"
+    validations:
+      required: true
+  - type: checkboxes
+    id: apps
+    attributes:
+      label: Connected apps
+      options:
+        - label: Claude Code
+        - label: Codex
+  - type: textarea
+    id: status
+    attributes:
+      label: What the Connect tab shows
+      description: The status next to each app, if relevant.
