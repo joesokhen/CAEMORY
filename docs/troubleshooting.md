@@ -10,11 +10,11 @@ Codex runs a hook only after you approve it, and it asks again whenever a hook c
 
 ## No card appears with my prompt
 
-Caemory shows a card only when a note matches your prompt. If you know a note exists, ask the assistant to check its memory. You can also search for the note in the **Notes** section.
+Caemory shows a card only when a note matches your prompt. If you know a note exists, ask the agent to check its memory. You can also search for the note in the **Notes** section.
 
-## The assistant used an old fact
+## The agent used an old fact
 
-Tell the assistant the correct fact. It will save a new revision of the same note, and from then on assistants see the new version.
+Tell the agent the correct fact. It will save a new revision of the same note, and from then on agents see the new version.
 
 ## I got a "Caemory stopped working" notification
 

@@ -2,9 +2,9 @@
 
 # Caemory
 
-**One memory for every agent you use.**
+**One continual memory for AI agents.**
 
-Tell one assistant something once. Every assistant you use knows it, corrections included.
+Everything your agents learn (preferences, decisions, fixes, corrections) keeps growing in one memory, with its history. Each prompt gets just the part that fits.
 
 [![Watch the demo](docs/media/caemory-demo-poster.png)](docs/media/caemory-demo.mp4)
 
@@ -14,13 +14,13 @@ Tell one assistant something once. Every assistant you use knows it, corrections
 
 ## What Caemory does
 
-Caemory gives Claude Code and Codex one shared memory on your Mac.
+Caemory is one memory that every agent you connect reads and writes, on your Mac. Claude Code and Codex connect today.
 
-When an assistant learns something worth keeping (a preference, a decision, a fact about your project), it saves a short note. The next session, in either app, gets that note when it matters. When something changes, the note gets a new revision, and the earlier version stays readable as history.
+When an agent learns something worth keeping (a preference, a decision, a fix, a fact about your project), it saves a short note. The memory keeps growing across sessions and apps: the next session, in any connected app, gets the note when it matters. When something changes, the note gets a new revision, and the earlier one stays readable as history.
 
-- **One memory, two assistants.** What you tell Codex, Claude Code knows, and the other way round.
-- **Revisions, not overwrites.** A correction becomes revision 2 of the same note. Ask "what changed?" and the assistant can tell you before and after.
-- **Only what's relevant.** With each prompt, the assistant gets a short card for a matching note, and reads the full note only when it needs it. Your context stays small.
+- **One memory for all your agents.** What you tell Codex, Claude Code knows, and the other way round.
+- **Revisions, not overwrites.** A correction becomes revision 2 of the same note. Ask "what changed?" and the agent can tell you before and after.
+- **Only what's relevant.** With each prompt, the agent gets a short card for a matching note, and reads the full note only when it needs it. Your context stays small.
 - **Stays on your Mac.** Notes are stored in your home folder. Caemory does not connect to the internet.
 - **You stay in control.** Turn note saving off, browse and delete notes, or remove Caemory from an app with one checkbox.
 

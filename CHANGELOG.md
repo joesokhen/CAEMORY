@@ -6,7 +6,7 @@ All notable changes to Caemory are listed here. Versions follow [Semantic Versio
 
 The first public release, for Macs with Apple silicon running macOS 13 or later. Signed with a Developer ID and notarized by Apple.
 
-- One shared memory for Claude Code and Codex: notes an assistant saves in one app reach the next session in either app.
+- One continual memory for Claude Code and Codex: notes an agent saves in one app reach the next session in either app.
 - Notes keep their revisions: a correction becomes a new revision, and earlier ones stay readable as history.
 - A short card for a matching note arrives with each prompt; the full note is read only when needed.
 - Connect or disconnect each app with one checkbox, and review every file change before it is applied. Connecting Codex also approves Caemory's two hooks.

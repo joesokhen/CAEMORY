@@ -39,10 +39,10 @@ The window has four sections in its sidebar: **Apps**, **Memory**, **Notes** and
 
 | Section | Setting | What it does |
 |---|---|---|
-| Memory | One memory for all my folders | What an assistant learns in one folder can come back in another. This is the default. |
+| Memory | One memory for all my folders | What an agent learns in one folder can come back in another. This is the default. |
 | Memory | A separate memory for each folder | Nothing crosses between folders. |
-| Memory | Agents can save new notes | Off means assistants can only search notes that already exist. |
-| Notes | Search and refresh | Browse, search and delete the notes assistants have saved. |
+| Memory | Agents can save new notes | Off means agents can only search notes that already exist. |
+| Notes | Search and refresh | Browse, search and delete the notes agents have saved. |
 | General | Tell me if an app stops reaching Caemory | Checks every 15 minutes and sends a macOS notification when an app stops reaching Caemory. |
 | General | Appearance | System, Light or Dark. Changes right away. |
 | General | Reset settings | Puts the settings above back as they came, after you confirm. Only settings change: your notes stay, and apps stay connected. |
