@@ -19,14 +19,14 @@ Caemory is one memory that every agent you connect reads and writes, on your Mac
 When an agent learns something worth keeping (a preference, a decision, a fix, a fact about your project), it saves a short note. The memory keeps growing across sessions and apps: the next session, in any connected app, gets the note when it matters. When something changes, the note gets a new revision, and the earlier one stays readable as history.
 
 - **One memory for all your agents.** What you tell Codex, Claude Code knows, and the other way round.
-- **Revisions, not overwrites.** A correction becomes revision 2 of the same note. Ask "what changed?" and the agent can tell you before and after.
-- **Only what's relevant.** With each prompt, the agent gets a short card for a matching note, and reads the full note only when it needs it. Your context stays small.
+- **Revisions and history.** A correction keeps the same note ID and adds a revision. Ask "what changed?" to compare it with the earlier version.
+- **Only what's relevant.** When a note matches your prompt, the agent can get a short preview called a card. It can then read the full note if needed. Your context stays small.
 - **Stays on your Mac.** Notes are stored in your home folder. Caemory does not connect to the internet.
 - **You stay in control.** Turn note saving off, browse and delete notes, or remove Caemory from an app with one checkbox.
 
 ## Status
 
-Caemory 0.2.0 is the first release: signed and notarized, for macOS. Download it from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
+Download the signed and notarized macOS app from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
 
 To hear about new releases, click **Watch** at the top of this page, then **Custom**, then **Releases**.
 

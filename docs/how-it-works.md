@@ -4,23 +4,29 @@ Caemory is one continual memory for AI agents: what your agents learn keeps grow
 
 ## Notes
 
-A note is one piece of knowledge worth keeping: "Biscuit is allergic to beef", "we ship on Fridays", "use the staging database for tests". The agent decides what deserves a note and writes it in its own words, with a title and a few tags. Caemory stores it.
+A note is one piece of knowledge worth keeping: "Biscuit is allergic to beef", "we ship on Fridays", "use the staging database for tests". The agent decides what deserves a note and writes it in its own words, with a title and a few tags. Caemory stores it under a stable **note ID**.
 
 Caemory's instructions ask agents to save only knowledge you'd want reused, never secrets, transcripts or activity logs. Each note records which app and session saved it.
 
+## Tags and links
+
+A **tag** is a label that helps an agent find notes with something in common. A release checklist and a decision about signing builds might both have the tag `release`. A **link** connects two specific notes and can explain why the checklist depends on that decision.
+
 ## Cards
 
-Every time you send a prompt, Caemory looks for a note that matches it and gives the agent a short card: the note's title and a handle to read more. The agent reads the full note only if it needs it. This keeps the context small, however many notes you have.
+A **card** is a short preview of a note that matches your prompt. It can include the title, tags and a **handle**. A handle is a shortcut the agent can use in this session to read more. The note ID stays the same across sessions.
 
-A card is a lead, not an order. The agent still checks that the note fits your question, and it can confirm with other sources when something may have changed.
+The agent checks whether a note fits your question. It can consult other sources when something may have changed.
 
 ## Revisions and history
 
 When something changes, the agent updates the existing note instead of writing a second one. The update becomes a new revision of the same note, and the newest revision is what agents see by default.
 
+For example, if shipping moves from Fridays to Thursdays, the same note can have revision 1 for Friday and revision 2 for Thursday. The note ID identifies the shipping rule. The revision number identifies a version of that rule.
+
 Earlier revisions are kept as history. Ask "what changed, and why?" and the agent can read the history and show you before and after.
 
-Deleting a note removes it. Deletion takes priority over history.
+Deleting a note removes it and its earlier revisions from Caemory. Copies in conversations or backups can remain.
 
 ## One memory for every connected app
 
