@@ -5,7 +5,14 @@
 - A Mac with Apple silicon, running macOS 13 Ventura or later.
 - Claude Code, Codex, or both, installed and signed in on this Mac.
 
-## Steps
+## Updating from 0.2
+
+1. Finish any active work in Claude Code and Codex, then quit both apps and Caemory. Use **Quit Caemory** in the menu bar.
+2. Open the new disk image, drag Caemory into Applications and choose **Replace**. Leave your notes in place.
+3. Open Caemory and check that your apps show **Connected**. Caemory refreshes its tools and the instructions it manages. If you edited those instructions yourself, review your changes before reconnecting.
+4. Restart Claude Code or Codex and start a new session. Existing chats may still list the previous tools.
+
+## First installation
 
 1. Download Caemory from the [Releases](https://github.com/joesokhen/CAEMORY/releases) page of this repository. Download it only from there.
 2. Open the download and move Caemory to your Applications folder.

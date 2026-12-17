@@ -2,6 +2,14 @@
 
 All notable changes to Caemory are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## 0.3.0 (2026-12-17)
+
+- Claude Code and Codex now use consistent names for saving, finding and updating notes.
+- Caemory updates its instructions when you upgrade, including the shared instructions both apps can read.
+- I verified that a note saved in 0.2 could be updated in 0.3 with its earlier revisions intact.
+
+See [Updating from 0.2](docs/install.md#updating-from-02) before replacing the app.
+
 ## 0.2.0 build 2 (2026-12-17)
 
 I clarified the wording in Notes. The delete warning now explains that deleting a note also removes its earlier revisions. Updating from build 1 keeps existing notes and their history.
