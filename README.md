@@ -19,8 +19,8 @@ Caemory is one memory that every agent you connect reads and writes, on your Mac
 When an agent learns something worth keeping (a preference, a decision, a fix, a fact about your project), it saves a short note. The memory keeps growing across sessions and apps: the next session, in any connected app, gets the note when it matters. When something changes, the note gets a new revision, and the earlier one stays readable as history.
 
 - **One memory for all your agents.** What you tell Codex, Claude Code knows, and the other way round.
-- **Revisions and history.** A correction keeps the same note ID and adds a revision. Ask "what changed?" to compare it with the earlier version.
-- **Only what's relevant.** When a note matches your prompt, the agent can get a short preview called a card. It can then read the full note if needed. Your context stays small.
+- **Revisions and history.** A correction updates the existing note and keeps the earlier version in its history. Ask "what changed?" to compare it with the earlier version.
+- **Only what's relevant.** Your agent can use the notes that fit your question without loading your entire history.
 - **Stays on your Mac.** Notes are stored in your home folder. Caemory does not connect to the internet.
 - **You stay in control.** Turn note saving off, browse and delete notes, or remove Caemory from an app with one checkbox.
 
