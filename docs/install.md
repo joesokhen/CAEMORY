@@ -5,7 +5,7 @@
 - A Mac with Apple silicon, running macOS 13 Ventura or later.
 - Claude Code, Codex, or both, installed and signed in on this Mac.
 
-## Updating from 0.2
+## Updating Caemory
 
 1. Finish any active work in Claude Code and Codex, then quit both apps and Caemory. Use **Quit Caemory** in the menu bar.
 2. Open the new disk image, drag Caemory into Applications and choose **Replace**. Leave your notes in place.

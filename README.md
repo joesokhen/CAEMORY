@@ -26,7 +26,7 @@ When an agent learns something worth keeping (a preference, a decision, a fix, a
 
 ## Status
 
-Download [Caemory 0.3.0 for macOS](https://github.com/joesokhen/CAEMORY/releases/tag/v0.3.0), signed with a Developer ID and notarized by Apple. If you already use Caemory, follow [Updating from 0.2](docs/install.md#updating-from-02).
+Download [Caemory 0.3.0 for macOS](https://github.com/joesokhen/CAEMORY/releases/tag/v0.3.0), signed with a Developer ID and notarized by Apple. If you already use Caemory, follow [Updating Caemory](docs/install.md#updating-caemory).
 
 To hear about new releases, click **Watch** at the top of this page, then **Custom**, then **Releases**.
 
