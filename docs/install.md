@@ -20,7 +20,7 @@ The Apps section then shows each app as **Connected**, and when it last reached 
 
 For each app you tick, Caemory:
 
-- puts its program and its instructions in `~/.cae`;
+- puts its program and its instructions in `~/.caemory`;
 - registers itself as a tool (an MCP server) for your user account;
 - adds its instructions to the app's global instructions file:
   - Claude Code: one import line in `~/.claude/CLAUDE.md`;
@@ -29,7 +29,7 @@ For each app you tick, Caemory:
 
 Codex runs a hook only after you approve it, so connecting Codex also approves Caemory's own two hooks: Caemory writes their entries to `~/.codex/config.toml`, the same entries Codex writes when you approve hooks in its settings. Without them Codex would skip both hooks.
 
-Before Caemory changes a file for the first time, it saves a copy next to it, named after the file with `.cae-backup` added. Unticking an app removes only what Caemory added.
+Before Caemory changes a file for the first time, it saves a copy next to it, named after the file with `.caemory-backup` added. Unticking an app removes only what Caemory added.
 
 Both apps still ask before they run a Caemory tool, unless you allow it in the app.
 

@@ -13,10 +13,10 @@ This removes everything Caemory added to the apps: the tool registration, the in
 
 To delete only your notes, open Caemory and, in the **General** section, click **Delete All Notes...** and confirm. This cannot be undone.
 
-Your notes and Caemory's program live in `~/.cae`. To remove everything, move that folder to the Trash:
+Your notes and Caemory's program live in `~/.caemory`. To remove everything, move that folder to the Trash:
 
-1. In Finder, choose **Go > Go to Folder**, type `~/.cae`, and press Return.
-2. Go up one level, and move the `.cae` folder to the Trash.
+1. In Finder, choose **Go > Go to Folder**, type `~/.caemory`, and press Return.
+2. Go up one level, and move the `.caemory` folder to the Trash.
 
 Once you empty the Trash, your notes are gone for good. Nothing else keeps a copy.
 
@@ -26,4 +26,4 @@ Move Caemory from Applications to the Trash.
 
 ## Optional: remove the backups
 
-The first time Caemory changed one of the apps' files, it saved the original next to it with `.cae-backup` added, for example `~/.claude/settings.json.cae-backup`. They're kept in case you want them back. You can delete them once you're happy.
+The first time Caemory changed one of the apps' files, it saved the original next to it with `.caemory-backup` added, for example `~/.claude/settings.json.caemory-backup`. They're kept in case you want them back. You can delete them once you're happy.
