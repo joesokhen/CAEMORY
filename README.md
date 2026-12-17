@@ -49,7 +49,7 @@ Full steps, and the exact list of what Caemory changes: [Install](docs/install.m
 
 | Guide | What's in it |
 |---|---|
-| [How it works](docs/how-it-works.md) | Notes, revisions, cards and history, in plain words |
+| [How it works](docs/how-it-works.md) | Notes, tags, links and revision history |
 | [Install](docs/install.md) | Setup, and every file Caemory adds or changes |
 | [Uninstall](docs/uninstall.md) | Removing Caemory completely |
 | [Privacy](docs/privacy.md) | What is stored, where, and what never leaves your Mac |
