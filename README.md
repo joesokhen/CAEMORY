@@ -24,13 +24,9 @@ When an assistant learns something worth keeping (a preference, a decision, a fa
 - **Stays on your Mac.** Notes are stored in your home folder. Caemory does not connect to the internet.
 - **You stay in control.** Turn note saving off, browse and delete notes, or remove Caemory from an app with one checkbox.
 
-## Where the name comes from
-
-Caemory began as CAE, a Continual Agent Intelligence Engine: an engine that lets agents keep what they learn and carry it into the next session, in any app. Caemory keeps those letters, and says what it is: memory.
-
 ## Status
 
-Caemory 0.2.0, the first signed and notarized release for macOS, is out. Download it from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
+Caemory 0.2.0 is the first release: signed and notarized, for macOS. Download it from [Releases](https://github.com/joesokhen/CAEMORY/releases), then follow [Install](docs/install.md).
 
 To hear about new releases, click **Watch** at the top of this page, then **Custom**, then **Releases**.
 
