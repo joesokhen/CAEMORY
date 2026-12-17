@@ -18,7 +18,7 @@ Your notes and Caemory's program live in `~/.caemory`. To remove everything, mov
 1. In Finder, choose **Go > Go to Folder**, type `~/.caemory`, and press Return.
 2. Go up one level, and move the `.caemory` folder to the Trash.
 
-Once you empty the Trash, your notes are gone for good. Nothing else keeps a copy.
+Emptying the Trash removes the local store. Copies may remain in conversations or backups. See [Privacy](privacy.md).
 
 ## Remove the app
 
