@@ -23,7 +23,7 @@ For each app you tick, Caemory:
 - puts its program and its instructions in `~/.caemory`;
 - registers itself as a tool (an MCP server) for your user account;
 - adds its instructions to the app's global instructions file:
-  - Claude Code: one import line in `~/.claude/CLAUDE.md`;
+  - Claude Code: one import line in `~/.claude/CLAUDE.md` (none if that file already imports `~/.codex/AGENTS.md`, which then carries the block);
   - Codex: a marked block in `~/.codex/AGENTS.md`, because that file cannot import another one;
 - adds two hooks to the app's settings (`~/.claude/settings.json` or `~/.codex/hooks.json`): one when a session starts, one when you send a prompt.
 

@@ -22,7 +22,7 @@ Yes, in the **Notes** section. To erase every note at once, use **Delete All Not
 The note gets a new revision. Assistants see the newest one, and the earlier ones stay readable as history until you delete the note.
 
 **Can I keep projects apart?**
-Yes. Choose **A separate memory per folder**.
+Yes. Choose **A separate memory for each folder**.
 
 **Windows or Linux?**
 Not yet.
