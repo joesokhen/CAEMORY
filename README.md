@@ -34,6 +34,12 @@ Download [Caemory 0.3.0 for macOS](https://github.com/joesokhen/CAEMORY/releases
 
 To hear about new releases, click **Watch** at the top of this page, then **Custom**, then **Releases**.
 
+## Roadmap
+
+I want more people to be able to switch agents without repeating what they’ve already shared. My next goals are to connect Caemory to Gemini models in Google Antigravity and bring the app to Windows and Linux.
+
+These are goals for future releases. Today, Caemory works with Codex and Claude Code on macOS.
+
 ## Requirements
 
 - A Mac with Apple silicon, running macOS 13 Ventura or later.
