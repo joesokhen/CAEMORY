@@ -8,9 +8,11 @@
 
 Everything your agents learn (preferences, decisions, fixes, corrections) keeps growing in one memory, with its history. Each prompt gets just the part that fits.
 
-[![Watch the demo](docs/media/caemory-demo-poster.png)](docs/media/caemory-demo.mp4)
+| [Meet Caemory (1:10)](docs/media/caemory-intro.mp4) | [Watch the full demo (2:41)](docs/media/caemory-demo.mp4) |
+| :---: | :---: |
+| [![Watch the Caemory introduction](docs/media/caemory-intro-poster.png)](docs/media/caemory-intro.mp4) | [![Watch the Codex and Claude Code demo](docs/media/caemory-demo-poster.png)](docs/media/caemory-demo.mp4) |
 
-[Watch the 2 minute demo](docs/media/caemory-demo.mp4): Codex saves a note, Claude corrects it, and a new Codex chat uses the correction.
+I save a note in Codex, correct it in Claude Code, then open a fresh Codex chat. Watch which version it remembers.
 
 </div>
 
