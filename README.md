@@ -4,6 +4,8 @@
 
 **One continual memory for AI agents.**
 
+[Visit caemory.l2ita.com](https://caemory.l2ita.com/) | [Download for Mac](https://github.com/joesokhen/CAEMORY/releases/latest)
+
 Everything your agents learn (preferences, decisions, fixes, corrections) keeps growing in one memory, with its history. Each prompt gets just the part that fits.
 
 [![Watch the demo](docs/media/caemory-demo-poster.png)](docs/media/caemory-demo.mp4)
