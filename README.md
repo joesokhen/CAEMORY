@@ -6,7 +6,9 @@
 
 [Visit caemory.l2ita.com](https://caemory.l2ita.com/) | [Download for Mac](https://github.com/joesokhen/CAEMORY/releases/latest)
 
-Everything your agents learn (preferences, decisions, fixes, corrections) keeps growing in one memory, with its history. Each prompt gets just the part that fits.
+If Claude Code already ruled out three fixes, why should Codex try them all again?
+
+Caemory gives your agents a shared, searchable memory on your Mac. A new chat can pick up what worked, what failed and why.
 
 | [Meet Caemory (1:10)](docs/media/caemory-intro.mp4) | [Watch the full demo (2:41)](docs/media/caemory-demo.mp4) |
 | :---: | :---: |
@@ -16,17 +18,25 @@ I save a note in Codex, correct it in Claude Code, then open a fresh Codex chat.
 
 </div>
 
-## What Caemory does
+## What makes a note useful later?
 
-Caemory is one memory that every agent you connect reads and writes, on your Mac. Claude Code and Codex connect today.
+Saving a note is the first step. The next agent needs to find it, see what changed and decide whether the earlier result still applies.
 
-When an agent learns something worth keeping (a preference, a decision, a fix, a fact about your project), it saves a short note. The memory keeps growing across sessions and apps: the next session, in any connected app, gets the note when it matters. When something changes, the note gets a new revision, and the earlier one stays readable as history.
+- **Revisions and history.** A correction updates the same note. Agents see the latest revision by default and can compare it with earlier ones. You can ask “What changed?” and, if the reason was saved, “Why?”
+- **Scoped lookup.** Share one memory across folders or keep a separate memory for each folder. Within that memory, agents can narrow a search by tag, preview matching notes as cards and follow links to related work.
+- **Reuse across domains.** A decision made in one task can guide another. If Claude Code records why Friday is reserved for launch support, Codex can use that decision when scheduling a customer workshop.
 
-- **One memory for all your agents.** What you tell Codex, Claude Code knows, and the other way round.
-- **Revisions and history.** A correction updates the existing note and keeps the earlier version in its history. Ask "what changed?" to compare it with the earlier version.
-- **Only what's relevant.** Your agent can use the notes that fit your question without loading your entire history.
-- **Stays on your Mac.** Notes are stored in your home folder. Caemory does not connect to the internet.
-- **You stay in control.** Turn note saving off, browse and delete notes, or remove Caemory from an app with one checkbox.
+Your agent decides what’s worth saving. Caemory keeps notes and their history on your Mac until you delete them. You can browse notes or turn saving off. [How it works](docs/how-it-works.md) explains how agents find a note. [Privacy](docs/privacy.md) covers what a connected agent can share with its provider.
+
+## What I’m testing
+
+Caemory is new and experimental. I’m looking for a measurable improvement in at least one of three areas, while keeping the quality of the answer at least as high.
+
+- **Less repeated work.** Does the agent avoid retrying approaches that already failed under the same conditions?
+- **Less reasoning time.** Can it use an earlier result to reach a sound answer sooner?
+- **Fewer tokens.** Does the whole task use fewer tokens, including the cost of saving and reading notes?
+
+The demo shows a correction carrying across apps and sessions. I haven’t established consistent savings on these measures yet. [See how I plan to measure them](https://caemory.l2ita.com/about.html#goals).
 
 ## Status
 
